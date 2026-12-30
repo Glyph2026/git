@@ -1,0 +1,23 @@
+﻿# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vs/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Dependencies / build output
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
